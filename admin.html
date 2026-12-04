@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - JobFinder</title>
+    <link rel="stylesheet" href="online job portal.css">
+</head>
+<body>
+
+<header>
+    <h2>JobFinder Admin</h2>
+    <nav>
+        <a href="online job portal.html">Home</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="form-container">
+    <h2>Add New Job</h2>
+
+    <form onsubmit="addJob(event)">
+        <input type="text" id="jobTitle"
+               placeholder="Job Title" required>
+
+        <input type="text" id="company"
+               placeholder="Company Name" required>
+
+        <input type="text" id="location"
+               placeholder="Job Location" required>
+
+        <input type="text" id="salary"
+               placeholder="Salary (Example: 3-5 LPA)" required>
+
+        <button type="submit">Add Job</button>
+    </form>
+
+    <p id="adminMessage"></p>
+</div>
+
+<script src="online job portal.js"></script>
+</body>
+</html>

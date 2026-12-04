@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+header {
+    background: #142d4e;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background: #245b96;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    padding: 13px;
+    width: 280px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: #ff9f1c;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.jobs {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.jobs h2 {
+    margin-bottom: 25px;
+}
+
+.job-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.job-card {
+    background: white;
+    padding: 25px;
+    width: 260px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+    text-align: left;
+}
+
+.job-card h3 {
+    color: #245b96;
+    margin-bottom: 15px;
+}
+
+.job-card p {
+    margin-bottom: 12px;
+}
+
+.job-card button {
+    margin-top: 10px;
+}
+
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.form-container {
+    width: 380px;
+    max-width: 90%;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #ccc;
+    text-align: center;
+}
+
+.form-container h2 {
+    color: #245b96;
+    margin-bottom: 25px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container button {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.form-container p {
+    margin-top: 10px;
+}
+
+.form-container a {
+    color: #245b96;
+    text-decoration: none;
+}
